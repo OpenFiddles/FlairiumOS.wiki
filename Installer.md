@@ -54,6 +54,6 @@ displaying a clear warning.
 
 ## Detailed documentation
 
-- [Installer implementation](../docs/installer.md)
-- [AirCake and AirP](../docs/aircake.md)
-- [Runtimes](../docs/runtimes.md)
+- [Installer implementation](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/installer.md)
+- [AirCake and AirP](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/aircake.md)
+- [Runtimes](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/runtimes.md)

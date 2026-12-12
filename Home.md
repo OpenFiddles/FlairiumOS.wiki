@@ -6,20 +6,20 @@ lightweight system profiles.
 
 ## Start here
 
-- [Getting Started](Getting-Started.md) - requirements, builds, and USB images
-- [Architecture](Architecture.md) - how the OS, kernel, installer, and packages fit together
-- [Building](Building.md) - build modes, commands, and output artifacts
-- [Installer](Installer.md) - the cage wizard, payloads, and install process
-- [Boot and Setup](Boot-and-Setup.md) - GRUB, Plymouth, and first-boot setup
-- [Desktop and Branding](Desktop-and-Branding.md) - Plasma, Xfce, wallpaper, and colour system
-- [EmberKen](EmberKen.md) - the pinned Linux kernel project
-- [Development](Development.md) - repository layout and validation workflow
+- [Getting Started](Getting-Started) - requirements, builds, and USB images
+- [Architecture](Architecture) - how the OS, kernel, installer, and packages fit together
+- [Building](Building) - build modes, commands, and output artifacts
+- [Installer](Installer) - the cage wizard, payloads, and install process
+- [Boot and Setup](Boot-and-Setup) - GRUB, Plymouth, and first-boot setup
+- [Desktop and Branding](Desktop-and-Branding) - Plasma, Xfce, wallpaper, and colour system
+- [EmberKen](EmberKen) - the pinned Linux kernel project
+- [Development](Development) - repository layout and validation workflow
 
 ## Project links
 
 - [Source repository](https://github.com/OpenFiddles/FlairiumOS)
 - [EmberKen kernel](https://github.com/OpenFiddles/EmberKen)
-- [Repository documentation](../docs/)
+- [Repository documentation](https://github.com/OpenFiddles/FlairiumOS/tree/main/docs)
 
 ## Current baseline
 

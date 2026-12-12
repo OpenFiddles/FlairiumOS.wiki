@@ -43,6 +43,6 @@ orange uses ink text for contrast.
 
 ## Detailed documentation
 
-- [Desktop look](../docs/flarium-look.md)
-- [Plasma customization](../docs/plasma-customization.md)
-- [Motion](../docs/motion.md)
+- [Desktop look](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/flarium-look.md)
+- [Plasma customization](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/plasma-customization.md)
+- [Motion](https://github.com/OpenFiddles/FlairiumOS/blob/main/docs/motion.md)
